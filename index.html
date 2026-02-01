@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Pitch Deck</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .slide {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        
+        .slide:nth-child(odd) {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .slide:nth-child(even) {
+            background: #f7f9fc;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            opacity: 0.9;
+            max-width: 600px;
+        }
+        
+        .content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .stat {
+            padding: 30px;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+        
+        .slide:nth-child(odd) .stat-number {
+            color: white;
+        }
+        
+        .stat-label {
+            font-size: 1.2rem;
+            margin-top: 10px;
+            opacity: 0.8;
+        }
+        
+        .text-content {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        li {
+            padding: 15px 0;
+            font-size: 1.3rem;
+        }
+        
+        li:before {
+            content: "✓ ";
+            color: #667eea;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+        
+        .slide:nth-child(odd) li:before {
+            color: #fff;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+        
+        .team-member {
+            padding: 20px;
+        }
+        
+        .team-member h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .team-member p {
+            opacity: 0.8;
+            font-size: 1.1rem;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .subtitle { font-size: 1.2rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- SLIDE 1: Title -->
+    <div class="slide">
+        <div class="content">
+            <h1>Your Company Name</h1>
+            <p class="subtitle">Transforming [Industry] with [Your Solution]</p>
+        </div>
+    </div>
+
+    <!-- SLIDE 2: Problem -->
+    <div class="slide">
+        <div class="content">
+            <h2>The Problem</h2>
+            <p class="text-content">
+                [Describe the problem you're solving. Make it clear and compelling. 
+                What pain point does your target market experience? Why does this matter?]
+            </p>
+        </div>
+    </div>
+
+    <!-- SLIDE 3: Solution -->
+    <div class="slide">
+        <div class="content">
+            <h2>Our Solution</h2>
+            <ul>
+                <li>Key feature or benefit #1</li>
+                <li>Key feature or benefit #2</li>
+                <li>Key feature or benefit #3</li>
+                <li>Key feature or benefit #4</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- SLIDE 4: Market Opportunity -->
+    <div class="slide">
+        <div class="content">
+            <h2>Market Opportunity</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">$XXB</div>
+                    <div class="stat-label">Total Market Size</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">XX%</div>
+                    <div class="stat-label">Annual Growth</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">XXM</div>
+                    <div class="stat-label">Target Customers</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 5: Traction -->
+    <div class="slide">
+        <div class="content">
+            <h2>Traction</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">XXX</div>
+                    <div class="stat-label">Customers</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">$XXX</div>
+                    <div class="stat-label">Revenue</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">XX%</div>
+                    <div class="stat-label">MoM Growth</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 6: Business Model -->
+    <div class="slide">
+        <div class="content">
+            <h2>Business Model</h2>
+            <p class="text-content">
+                [Explain how you make money. What's your pricing model? 
+                What are your unit economics? What's the path to profitability?]
+            </p>
+        </div>
+    </div>
+
+    <!-- SLIDE 7: Team -->
+    <div class="slide">
+        <div class="content">
+            <h2>The Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <h3>Founder Name</h3>
+                    <p>CEO</p>
+                    <p style="margin-top: 10px;">Previous experience at [Company]. Expert in [Domain].</p>
+                </div>
+                <div class="team-member">
+                    <h3>Founder Name</h3>
+                    <p>CTO</p>
+                    <p style="margin-top: 10px;">Led engineering at [Company]. Built [Achievement].</p>
+                </div>
+                <div class="team-member">
+                    <h3>Founder Name</h3>
+                    <p>COO</p>
+                    <p style="margin-top: 10px;">[Years] years scaling [Type] companies.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SLIDE 8: The Ask -->
+    <div class="slide">
+        <div class="content">
+            <h2>We're Raising</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">$XXM</div>
+                    <div class="stat-label">Funding Round</div>
+                </div>
+            </div>
+            <p class="subtitle" style="margin-top: 50px;">
+                Contact: your.email@company.com
+            </p>
+        </div>
+    </div>
+</body>
+</html>
